@@ -1,0 +1,16 @@
+name: Add / update a graph database
+description: Suggest a new graph database or a correction
+labels: ["entry"]
+body:
+  - type: input
+    id: name
+    attributes: { label: Database name }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: GitHub repo or product URL }
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes: { label: "Org, category (property_graph/rdf_triplestore/embedded), open source?, EXACT license, what it does" }
+    validations: { required: true }
