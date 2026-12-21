@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "graph-databases-directory"
 version = "0.1.0"
-description = "A curated, machine-readable directory of graph databases — property graphs, RDF triplestores, and embedded graph engines — with a CLI."
+description = "A curated, machine-readable directory of graph databases: property graphs, RDF triplestores, and embedded graph engines: with a CLI."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }

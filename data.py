@@ -1,12 +1,12 @@
-"""Graph Databases Directory — curated registry.
+"""Graph Databases Directory: curated registry.
 
-A catalog of **graph databases**: systems whose primary data model is a graph —
+A catalog of **graph databases**: systems whose primary data model is a graph -
 either a labelled-property graph (nodes/edges with properties, queried with
 Cypher/Gremlin/GQL) or an RDF triplestore (subject-predicate-object triples,
-queried with SPARQL) — plus embeddable, in-process graph engines.
+queried with SPARQL): plus embeddable, in-process graph engines.
 
 This is deliberately distinct from *vector databases* (similarity search over
-embeddings). Graph-database licensing is famously messy — several vendors use
+embeddings). Graph-database licensing is famously messy: several vendors use
 the Business Source License (BSL), the Server Side Public License (SSPL), or GPL
 rather than a permissive OSI license. Each entry records the EXACT license
 (verified from the project's own LICENSE file) and a source-state:
@@ -51,7 +51,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated graph databases. Licenses verified from each project's own
+# Registry: curated graph databases. Licenses verified from each project's own
 # LICENSE file (see module docstring). Source-available (BSL/SSPL) marked 🔃.
 # ---------------------------------------------------------------------------
 TOOLS: list[Tool] = [
@@ -126,7 +126,7 @@ TOOLS: list[Tool] = [
     # --- Embedded / in-process graph engines ---
     Tool("KùzuDB", "Kùzu", Category.embedded,
          "https://github.com/kuzudb/kuzu", True, "MIT",
-         note="Embeddable property-graph DB — \"DuckDB for graphs\"; columnar, Cypher, in-process.",
+         note="Embeddable property-graph DB: \"DuckDB for graphs\"; columnar, Cypher, in-process.",
          tags=("embedded", "cypher", "columnar", "analytics")),
     Tool("CozoDB", "Cozo", Category.embedded,
          "https://github.com/cozodb/cozo", True, "MPL-2.0",
@@ -140,4 +140,12 @@ TOOLS: list[Tool] = [
          "https://github.com/terminusdb/terminusdb", True, "Apache-2.0",
          note="Versioned document & graph DB with a Git-like model and an embeddable Rust storage core.",
          tags=("versioned", "git-like", "rust")),
+    Tool("org-brain-generator", "Teleion Labs", Category.embedded,
+         "https://github.com/Amarel-Taylor-Scott/org-brain-generator", True, "MIT",
+         note="Pure-stdlib embedded SQLite typed property graph (recursive CTE) + 384-d hybrid vector/FTS5 Analog 0-100 Org Brain (70% default usable confidence) with STDIO/HTTP MCP server.",
+         tags=("embedded", "sqlite", "property-graph", "hybrid", "mcp", "org-brain")),
+    Tool("hybrid-graph-mapper", "Amarel-Taylor-Scott", Category.embedded,
+         "https://github.com/Amarel-Taylor-Scott/hybrid-graph-mapper", True, "MIT",
+         note="Embeddable Python knowledge-graph engine fusing deterministic parsing, NLP, and provenance-aware both-context edge scoring.",
+         tags=("embedded", "knowledge-graph", "python", "provenance")),
 ]

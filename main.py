@@ -1,4 +1,4 @@
-"""Graph Databases Directory — CLI."""
+"""Graph Databases Directory: CLI."""
 
 from __future__ import annotations
 
