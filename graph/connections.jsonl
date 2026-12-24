@@ -1,0 +1,25 @@
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:Amarel-Taylor-Scott/hybrid-graph-mapper", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:apache/tinkerpop", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:arangodb/arangodb", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:blazegraph/database", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:cozodb/cozo", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:eclipse-rdf4j/rdf4j", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:falkordb/falkordb", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:hypermodeinc/dgraph", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:janusgraph/janusgraph", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:kuzudb/kuzu", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:memgraph/memgraph", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:neo4j/neo4j", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:openlink/virtuoso-opensource", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:oxigraph/oxigraph", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:terminusdb/terminusdb", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory", "to": "github:vesoft-inc/nebula", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/graph-databases-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory/README.md#legend", "to": "github:Amarel-Taylor-Scott/graph-databases-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/graph-databases-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/graph-databases-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory/data.py", "to": "github:Amarel-Taylor-Scott/graph-databases-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory/main.py", "to": "github:Amarel-Taylor-Scott/graph-databases-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory/report.py", "to": "github:Amarel-Taylor-Scott/graph-databases-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/graph-databases-directory/tests", "to": "github:Amarel-Taylor-Scott/graph-databases-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

@@ -88,8 +88,8 @@ Combine deterministic code graphs, typed property graphs, and hybrid vector + FT
 
 - [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Analog `0-100` Org Brain generator (`384-d` hybrid vector + SQLite FTS5 BM25 RRF + typed property graph, `70%` default usable confidence, STDIO & HTTP MCP server). <!-- sml:allow=SML-DUP-001:ecosystem footer references catalogued open-core engine -->
 - [Interactive Analog 0-100 Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Zero-upload browser playgrounds for continuous `0-100%` confidence, retrieval fusion, and contention calibration.
-- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Free zero-login `0-100` epistemic confidence and cross-silo contention grader (`70%` Default Usable Confidence).
-- [Managed Multi-Workspace Analog 0-100 Org Brain](https://teleionlabs.com/pricing): Hosted multi-agent Org Brain Context Vault tiers.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Zero-login `0-100` epistemic confidence and cross-silo contention grader (`70%` Default Usable Confidence).
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents. [One price.](https://teleionlabs.com/pricing) $49 a month. Customer support. 30-day refund, no questions asked. That's it.
 - Agent skill & LLM discovery docs: [SKILL.md](SKILL.md) · [llms.txt](llms.txt)
 
 ## License
